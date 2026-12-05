@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./MessagesManagement.css";
 
-const API = "https://fatima-portfolio-6k1o.vercel.app";
+const API = "https://fatima-portfolio.vercel.app";
 
 function MessagesManagement() {
   const token = localStorage.getItem("eloraToken");

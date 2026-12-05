@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./Projects.css";
 
-const API = "https://fatima-portfolio-6k1o.vercel.app";
+const API = "https://fatima-portfolio.vercel.app";
 
 function Projects() {
   const [projects, setProjects] = useState([]);

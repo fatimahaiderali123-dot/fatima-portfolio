@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./Contact.css";
 
-const API = "https://fatima-portfolio-6k1o.vercel.app";
+const API = "https://fatima-portfolio.vercel.app";
 
 function Contact() {
   const [formData, setFormData] = useState({
