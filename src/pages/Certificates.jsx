@@ -7,7 +7,7 @@ function Certificates() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/certificates")
+    fetch("https://fatima-portfolio-6k1o.vercel.app/api/certificates")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Could not load certificates");

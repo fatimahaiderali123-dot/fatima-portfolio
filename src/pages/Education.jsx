@@ -7,7 +7,7 @@ function Education() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/education")
+    fetch("https://fatima-portfolio-6k1o.vercel.app/api/education")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Could not load education");

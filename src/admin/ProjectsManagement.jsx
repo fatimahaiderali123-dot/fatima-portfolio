@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:5000";
+const API = "https://fatima-portfolio-6k1o.vercel.app";
 
 function ProjectsManagement() {
   const token = localStorage.getItem("eloraToken");
