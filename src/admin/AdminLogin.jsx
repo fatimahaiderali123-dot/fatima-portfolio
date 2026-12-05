@@ -22,7 +22,7 @@ function AdminLogin() {
     setLoading(true);
 
     try {
-      const response = await fetch("https://fatima-portfolio.vercel.app/api/admin/login", {
+      const response = await fetch("https://fatima-portfolio-wine.vercel.app/api/admin/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
