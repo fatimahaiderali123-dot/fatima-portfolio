@@ -1,0 +1,261 @@
+
+.about-section {
+  min-height: 650px;
+  padding: 100px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  background-color: #f4f0e8;
+}
+
+.about-content {
+  max-width: 570px;
+}
+
+.about-label {
+  color: #b18a4a;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.about-content h2 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: normal;
+  color: #292720;
+  margin-bottom: 28px;
+}
+
+.about-content h2 span {
+  color: #b18a4a;
+  font-style: italic;
+}
+
+.about-description {
+  color: #777064;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.about-details {
+  display: flex;
+  gap: 45px;
+  margin: 35px 0;
+  flex-wrap: wrap;
+}
+
+.about-details span {
+  color: #b18a4a;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.about-details h3 {
+  color: #292720;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: normal;
+  margin-top: 10px;
+}
+
+.about-button {
+  display: inline-block;
+  padding: 14px 27px;
+  background-color: #292720;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.about-button:hover {
+  background-color: #b18a4a;
+}
+
+.about-image-area {
+  width: 350px;
+  height: 420px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.about-image-frame {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(145deg, #e8ddc8, #cdbb9e);
+  border: 10px solid #fffdf9;
+  box-shadow: 0 15px 45px rgba(41, 39, 32, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.about-image-frame {
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+}
+
+.about-image-frame p {
+  position: absolute;
+  bottom: 20px;
+  background: rgba(250, 248, 243, 0.88);
+  padding: 10px 15px;
+}
+
+.about-image-frame p {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #71634e;
+}
+
+@media (max-width: 900px) {
+  .about-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 75px 7%;
+  }
+
+  .about-content h2 {
+    font-size: 36px;
+  }
+
+  .about-image-area {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+
+/* IMPROVED RESPONSIVE ABOUT PAGE */
+
+/* TABLET */
+@media (max-width: 900px) {
+  .about-section {
+    min-height: auto;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 75px 6%;
+    gap: 45px;
+  }
+
+  .about-content {
+    width: 100%;
+    max-width: 650px;
+  }
+
+  .about-content h2 {
+    font-size: clamp(34px, 5vw, 42px);
+  }
+
+  .about-details {
+    justify-content: center;
+    gap: 35px;
+  }
+
+  .about-image-area {
+    width: min(100%, 350px);
+    height: 420px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .about-section {
+    padding: 55px 20px;
+    gap: 35px;
+  }
+
+  .about-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+  }
+
+  .about-description {
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .about-details {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin: 30px 0;
+  }
+
+  .about-details h3 {
+    font-size: 16px;
+  }
+
+  .about-button {
+    padding: 14px 25px;
+  }
+
+  .about-image-area {
+    width: calc(100% - 15px);
+    max-width: 300px;
+    height: 360px;
+  }
+
+  .about-image-frame {
+    border-width: 7px;
+  }
+
+  .about-image-frame p {
+    bottom: 15px;
+    padding: 9px 12px;
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-align: center;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+  .about-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .about-content h2 {
+    font-size: 29px;
+  }
+
+  .about-image-area {
+    height: 320px;
+  }
+}
+/* CENTER ABOUT PAGE TEXT ON ALL SCREENS */
+.about-content {
+  text-align: center;
+}
+
+.about-details {
+  justify-content: center;
+}
+
+.about-description {
+  text-align: center;
+}

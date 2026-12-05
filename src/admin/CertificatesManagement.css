@@ -1,0 +1,109 @@
+
+#certificates {
+  color: #292720;
+}
+
+#certificates > h2 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: normal;
+  margin: 30px 0 20px;
+}
+
+#certificates form {
+  max-width: 850px;
+  padding: 30px;
+  background: #fffdf9;
+  border: 1px solid #eee6d9;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(41, 39, 32, 0.04);
+}
+
+#certificates form label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #776b58;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+#certificates form input,
+#certificates form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e5dccd;
+  border-radius: 5px;
+  background: #faf8f3;
+  color: #292720;
+  font: inherit;
+  outline: none;
+}
+
+#certificates form input:focus,
+#certificates form textarea:focus {
+  border-color: #b18a4a;
+}
+
+#certificates form textarea {
+  resize: vertical;
+}
+
+#certificates button {
+  margin: 20px 10px 0 0;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 4px;
+  background: #b18a4a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#certificates button:hover {
+  background: #292720;
+}
+
+#certificates > div {
+  max-width: 850px;
+  padding: 22px;
+  margin-bottom: 15px;
+  background: #fffdf9;
+  border: 1px solid #eee6d9;
+  border-left: 3px solid #b18a4a;
+  border-radius: 6px;
+}
+
+#certificates > div h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+#certificates > div p {
+  color: #776b58;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#certificates > div img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  #certificates form {
+    padding: 18px;
+  }
+
+  #certificates > h2 {
+    font-size: 23px;
+  }
+
+  #certificates button {
+    width: 100%;
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,285 @@
+
+.home-section {
+  min-height: 650px;
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background-color: #faf8f3;
+  overflow: hidden;
+}
+
+.home-content {
+  max-width: 570px;
+}
+
+.home-label {
+  color: #b18a4a;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.home-content h1 {
+  font-family: Georgia, serif;
+  font-size: 58px;
+  line-height: 1.2;
+  font-weight: normal;
+  color: #292720;
+  margin-bottom: 25px;
+}
+
+.home-content h1 span {
+  color: #b18a4a;
+  font-style: italic;
+}
+
+.home-description {
+  color: #777064;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 480px;
+  margin-bottom: 35px;
+}
+
+.home-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.home-primary-btn,
+.home-secondary-btn {
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.home-primary-btn {
+  background-color: #292720;
+  color: white;
+}
+
+.home-primary-btn:hover {
+  background-color: #b18a4a;
+}
+
+.home-secondary-btn {
+  border: 1px solid #b18a4a;
+  color: #292720;
+}
+
+.home-secondary-btn:hover {
+  background-color: #eee5d6;
+}
+
+.home-note {
+  margin-top: 55px;
+  color: #a39b8c;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.home-image-area {
+  position: relative;
+  width: 350px;
+  height: 420px;
+  flex-shrink: 0;
+}
+
+.home-image-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(145deg, #e9dfce, #d4c1a3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 10px solid #fffdf9;
+  box-shadow: 0 15px 45px rgba(41, 39, 32, 0.12);
+}
+
+.home-initials {
+  font-family: Georgia, serif;
+  font-size: 105px;
+  color: #fffdf9;
+  font-style: italic;
+}
+
+.home-image-card p {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #292720;
+  margin-top: 15px;
+}
+
+.home-image-card span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #71634e;
+  margin-top: 10px;
+}
+
+.home-decoration {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #b18a4a;
+  top: 20px;
+  right: -20px;
+}
+
+@media (max-width: 900px) {
+  .home-section {
+    flex-direction: column;
+    padding: 70px 7%;
+    align-items: flex-start;
+  }
+
+  .home-content h1 {
+    font-size: 43px;
+  }
+
+  .home-image-area {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-content h1 {
+    font-size: 36px;
+  }
+}
+
+
+/* IMPROVED RESPONSIVE HOME PAGE */
+
+/* TABLET */
+@media (max-width: 900px) {
+  .home-section {
+    min-height: auto;
+    padding: 70px 6%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 55px;
+  }
+
+  .home-content {
+    width: 100%;
+    max-width: 650px;
+  }
+
+  .home-content h1 {
+    font-size: clamp(38px, 6vw, 48px);
+  }
+
+  .home-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  .home-image-area {
+    width: min(100%, 350px);
+    height: 400px;
+    margin-right: 15px;
+  }
+
+  .home-note {
+    line-height: 1.8;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .home-section {
+    padding: 55px 20px;
+    gap: 45px;
+  }
+
+  .home-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+  }
+
+  .home-content h1 {
+    font-size: clamp(32px, 9vw, 40px);
+    line-height: 1.25;
+  }
+
+  .home-description {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .home-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 13px;
+  }
+
+  .home-primary-btn,
+  .home-secondary-btn {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 15px 18px;
+  }
+
+  .home-note {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-top: 35px;
+  }
+
+  .home-image-area {
+    width: calc(100% - 20px);
+    max-width: 300px;
+    height: 350px;
+    margin-right: 15px;
+  }
+
+  .home-initials {
+    font-size: 85px;
+  }
+
+  .home-image-card p {
+    font-size: 11px;
+  }
+
+  .home-image-card span {
+    font-size: 8px;
+    text-align: center;
+  }
+
+  .home-decoration {
+    top: 14px;
+    right: -14px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+  .home-content h1 {
+    font-size: 30px;
+  }
+
+  .home-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}

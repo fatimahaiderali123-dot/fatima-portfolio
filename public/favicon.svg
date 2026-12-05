@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#FAF8F3"/>
+  <rect x="3" y="3" width="58" height="58" rx="10"
+        fill="none" stroke="#B18A4A" stroke-width="1.2"/>
+  <path d="M12 19 Q32 5 52 19 M12 45 Q32 59 52 45"
+        fill="none" stroke="#B18A4A" stroke-width="0.8"/>
+  <text x="32" y="39" text-anchor="middle"
+        font-family="Georgia,serif" font-size="27"
+        font-style="italic" fill="#A77B36">FH</text>
+  <circle cx="32" cy="10" r="1.5" fill="#B18A4A"/>
+  <circle cx="32" cy="54" r="1.5" fill="#B18A4A"/>
+</svg>

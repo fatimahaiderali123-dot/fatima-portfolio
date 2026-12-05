@@ -1,0 +1,267 @@
+
+.contact-section {
+  min-height: 650px;
+  padding: 100px 10%;
+  background-color: #f4f0e8;
+}
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-heading > p:first-child {
+  color: #b18a4a;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.contact-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: normal;
+  color: #292720;
+}
+
+.contact-heading h1 span {
+  color: #b18a4a;
+  font-style: italic;
+}
+
+.contact-heading > p:last-child {
+  color: #777064;
+  font-size: 14px;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+.contact-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  color: #292720;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: #777064;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.contact-detail {
+  margin-bottom: 25px;
+}
+
+.contact-detail span {
+  color: #b18a4a;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.contact-detail p {
+  color: #292720;
+  font-size: 14px;
+  margin-top: 9px;
+}
+
+.contact-form {
+  background-color: #fffdf9;
+  padding: 35px;
+  box-shadow: 0 10px 35px rgba(41, 39, 32, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  color: #292720;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 22px;
+  border: 1px solid #e8ddc8;
+  background-color: #faf8f3;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #292720;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #b18a4a;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 15px;
+  background-color: #292720;
+  color: white;
+  border: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #b18a4a;
+}
+
+@media (max-width: 750px) {
+  .contact-section {
+    padding: 70px 6%;
+  }
+
+  .contact-heading h1 {
+    font-size: 35px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+}
+/* IMPROVED RESPONSIVE CONTACT PAGE */
+
+/* TABLET */
+@media (max-width: 900px) {
+  .contact-section {
+    min-height: auto;
+    padding: 80px 7%;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 650px;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-info h2 {
+    font-size: 27px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 750px) {
+  .contact-section {
+    padding: 60px 20px;
+  }
+
+  .contact-heading {
+    margin-bottom: 40px;
+  }
+
+  .contact-heading > p:first-child {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .contact-heading h1 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .contact-heading > p:last-child {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+
+  .contact-info h2 {
+    font-size: 24px;
+  }
+
+  .contact-info > p {
+    font-size: 13px;
+  }
+
+  .contact-form {
+    width: 100%;
+    padding: 22px 18px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+  .contact-section {
+    padding: 50px 15px;
+  }
+
+  .contact-heading h1 {
+    font-size: 28px;
+  }
+
+  .contact-form {
+    padding: 18px 14px;
+  }
+}
+/* CENTER CONTACT PAGE TEXT */
+.contact-section {
+  text-align: center;
+}
+
+.contact-info {
+  text-align: center;
+}
+
+.contact-form {
+  text-align: center;
+}
+
+.contact-form label {
+  text-align: center;
+}
+
+.contact-form label {
+  text-align: left;
+  align-self: flex-start;
+  padding-left: 10px;
+}
